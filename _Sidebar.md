@@ -1,4 +1,4 @@
 [Home Page](https://github.com/GamesByMoonlight/TheThief-TheMuse2D/wiki)
-[Prjecect help Page](#homepage)
-[Home Page](#homepage)
+[Project help](https://github.com/GamesByMoonlight/TheThief-TheMuse2D/wiki/Adding-XBox-Controllers)
+[Muse Page](#homepage)
 
